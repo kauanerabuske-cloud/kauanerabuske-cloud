@@ -19,10 +19,11 @@ Estou no começo da minha jornada em tecnologia e adoro aprender fazendo. Gosto 
 ## Ferramentas e tecnologias
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" title="HTML5"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" title="CSS3"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub"/>
 
 ## Estou aprendendo
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"/> <img src="https://api.iconify.design/mdi/database.svg?color=%235B8CC4&width=40&height=40" width="40" height="40" alt="SQL" title="SQL"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma" title="Figma"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"/> <img src="https://api.iconify.design/mdi/database.svg?color=%235B8CC4&width=40&height=40" width="40" height="40" alt="SQL" title="SQL"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40" alt="Figma" title="Figma"/>
 
 <div align="center"> <img src="https://github-production-user-asset-6210df.s3.amazonaws.com/234282005/692885842-fb091047-e6f1-4e2f-b331-73a1ed2cd88f.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261103%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261103T001552Z&X-Amz-Expires=300&X-Amz-Signature=17a32114f3e1d403f03213f5dbf16d914174c09f0c43a25c807051383a46302d&X-Amz-SignedHeaders=host&response-content-type=image%2Fgif" width="420" alt="Brilhos animados"/> </div>
 
