@@ -1,6 +1,6 @@
 <div align="center"> <img src="https://github.com/user-attachments/assets/02277465-96fa-4c0f-853b-e2bf9b1f158d" width="100%" alt="Ondas animadas em tons pastel"/>
 
-  ## Oi, eu sou a Kauane 
+  ## Kauane Rabuske
 Estudante de Análise e Desenvolvimento de Sistemas
 
 <img src="https://img.shields.io/badge/Florian%C3%B3polis-SC-F4B6C2?style=for-the-badge" alt="Florianópolis, SC"/> <img src="https://img.shields.io/badge/Infnet-ADS-A8C3A0?style=for-the-badge" alt="Infnet, ADS"/> <img src="https://img.shields.io/badge/Buscando-primeiro%20est%C3%A1gio-F9D9A8?style=for-the-badge" alt="Buscando primeiro estágio"/>
